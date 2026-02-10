@@ -1,0 +1,72 @@
+/* ===== BASE ===== */
+
+body{
+  background-color: lightblue;
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* ===== CONTENEDOR GRID ===== */
+
+.contenedor{
+  width: 90%;
+  margin: auto;
+  background: turquoise;
+  padding: 20px;
+
+  display: grid;
+  gap: 20px;
+}
+
+/* ===== TEXTOS ===== */
+
+h1, h2{
+  text-align: center;
+}
+
+h2{
+  text-shadow: 7px 5px 3px gray;
+}
+
+p{
+  padding: 10px;
+  text-align: justify;
+}
+
+/* ===== IMÁGENES RESPONSIVE ===== */
+
+img{
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* ===== TABLET ===== */
+
+@media (min-width: 768px){
+
+  .contenedor{
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  h1{
+    grid-column: 1 / -1;
+  }
+
+}
+
+/* ===== DESKTOP ===== */
+
+@media (min-width: 1024px){
+
+  .contenedor{
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  h1{
+    grid-column: 1 / -1;
+  }
+
+}
+
+
